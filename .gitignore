@@ -1,31 +1,43 @@
-# 忽略.vscode文件夹
-.vscode/
-.VSCodeCounter
+# 编译产物
+Ghost-Downloader-3.dist/
+Ghost-Downloader-3.build/
+*.exe
+*.dll
 
-# 忽略工作区文件
-*.code-workspace
-.DS_Store
-
-# 忽略 .idea
-.idea/
-
-# 忽略python缓存文件
-*/__pycache__
+# Python
+__pycache__/
 *.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# 忽略日志文件
-log/
-*.log
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 
-# 忽略 ui 文件
-*.ui
-
-# 忽略 Ghost Downloader 文件
+# 运行时文件
+Ghost Downloader 运行日志.log
 Ghost Downloader 记录文件
 Ghost Downloader 配置文件.json
 
-# 忽略构建文件
-build/
-dist/
-output/
-*.spec
+# 系统文件
+.DS_Store
+Thumbs.db
